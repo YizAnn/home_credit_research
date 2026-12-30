@@ -1,0 +1,13 @@
+ratio,ratio_bin,left,right,closed
+credit_income_ratio,Q1,0.03749981250093749,1.81934,left
+credit_income_ratio,Q2,1.81934,2.76528,left
+credit_income_ratio,Q3,2.76528,3.9053333333333335,left
+credit_income_ratio,Q4,3.9053333333333335,5.7708631578947385,left
+credit_income_ratio,Q5,5.7708631578947385,84.73684210526316,both
+credit_income_ratio,missing,,,missing
+annuity_income_ratio,Q1,0.0033333333333333335,0.10358072727272728,left
+annuity_income_ratio,Q2,0.10358072727272728,0.1438,left
+annuity_income_ratio,Q3,0.1438,0.18591124183006535,left
+annuity_income_ratio,Q4,0.18591124183006535,0.24676,left
+annuity_income_ratio,Q5,0.24676,1.8759649122807018,both
+annuity_income_ratio,missing,,,missing

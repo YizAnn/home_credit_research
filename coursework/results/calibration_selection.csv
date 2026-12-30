@@ -1,0 +1,4 @@
+candidate,method,final_recipe
+GB02,raw,"if calibrated: base train folds 1-4, calibrator refit all fold 0; raw full-dev comparator evaluated separately"
+LR02,raw,"if calibrated: base train folds 1-4, calibrator refit all fold 0; raw full-dev comparator evaluated separately"
+GB01,raw,"if calibrated: base train folds 1-4, calibrator refit all fold 0; raw full-dev comparator evaluated separately"

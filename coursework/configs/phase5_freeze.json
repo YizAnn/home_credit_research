@@ -1,0 +1,272 @@
+{
+  "status": "frozen_before_holdout",
+  "primary_model": "GB02_D",
+  "data_rules": "original Phase 2A/2B main specification, all three Phase 4C variants retained as development-only sensitivities; changes in mean AUC below 0.001",
+  "feature_groups_sha256": "ec9a99395ff3600150020da6ea080ec01061af455bd8c07772c77f8f73e45851",
+  "development_features_sha256": "24dc85187805b8c0b7ad68e3f6f32f8df876339e638091d8fc294cedf4f081e1",
+  "split_manifest_sha256": "82465efc4a98bb8cc256989a3bc5f436a01c8817e7b3f71e5df4b71007493971",
+  "models": [
+    {
+      "id": "constant",
+      "family": "constant",
+      "group": null,
+      "params": {}
+    },
+    {
+      "id": "GB02_A",
+      "family": "lightgbm",
+      "group": "A",
+      "params": {
+        "deterministic": true,
+        "force_col_wise": true,
+        "learning_rate": 0.05,
+        "min_child_samples": 150,
+        "n_estimators": 250,
+        "n_jobs": 3,
+        "num_leaves": 63,
+        "random_state": 20261124,
+        "reg_lambda": 2.0,
+        "verbosity": -1
+      }
+    },
+    {
+      "id": "GB02_B",
+      "family": "lightgbm",
+      "group": "B",
+      "params": {
+        "deterministic": true,
+        "force_col_wise": true,
+        "learning_rate": 0.05,
+        "min_child_samples": 150,
+        "n_estimators": 250,
+        "n_jobs": 3,
+        "num_leaves": 63,
+        "random_state": 20261124,
+        "reg_lambda": 2.0,
+        "verbosity": -1
+      }
+    },
+    {
+      "id": "GB02_C",
+      "family": "lightgbm",
+      "group": "C",
+      "params": {
+        "deterministic": true,
+        "force_col_wise": true,
+        "learning_rate": 0.05,
+        "min_child_samples": 150,
+        "n_estimators": 250,
+        "n_jobs": 3,
+        "num_leaves": 63,
+        "random_state": 20261124,
+        "reg_lambda": 2.0,
+        "verbosity": -1
+      }
+    },
+    {
+      "id": "GB02_D",
+      "family": "lightgbm",
+      "group": "D",
+      "params": {
+        "deterministic": true,
+        "force_col_wise": true,
+        "learning_rate": 0.05,
+        "min_child_samples": 150,
+        "n_estimators": 250,
+        "n_jobs": 3,
+        "num_leaves": 63,
+        "random_state": 20261124,
+        "reg_lambda": 2.0,
+        "verbosity": -1
+      }
+    },
+    {
+      "id": "LR02_D",
+      "family": "logistic",
+      "group": "D",
+      "params": {
+        "C": 10.0,
+        "max_iter": 500,
+        "random_state": 20261124,
+        "solver": "lbfgs",
+        "tol": 0.0001
+      }
+    },
+    {
+      "id": "RF_D",
+      "family": "random_forest",
+      "group": "D",
+      "params": {
+        "n_estimators": 30,
+        "max_depth": 10,
+        "min_samples_leaf": 30,
+        "max_features": "sqrt",
+        "random_state": 20261124,
+        "n_jobs": 3
+      }
+    },
+    {
+      "id": "GB00_D",
+      "family": "lightgbm",
+      "group": "D",
+      "params": {
+        "deterministic": true,
+        "force_col_wise": true,
+        "learning_rate": 0.05,
+        "min_child_samples": 100,
+        "n_estimators": 150,
+        "n_jobs": 3,
+        "num_leaves": 31,
+        "random_state": 20261124,
+        "verbosity": -1
+      }
+    },
+    {
+      "id": "GB01_D",
+      "family": "lightgbm",
+      "group": "D",
+      "params": {
+        "deterministic": true,
+        "force_col_wise": true,
+        "learning_rate": 0.05,
+        "min_child_samples": 100,
+        "n_estimators": 300,
+        "n_jobs": 3,
+        "num_leaves": 31,
+        "random_state": 20261124,
+        "verbosity": -1
+      }
+    },
+    {
+      "id": "GB01_A",
+      "family": "lightgbm",
+      "group": "A",
+      "params": {
+        "deterministic": true,
+        "force_col_wise": true,
+        "learning_rate": 0.05,
+        "min_child_samples": 100,
+        "n_estimators": 300,
+        "n_jobs": 3,
+        "num_leaves": 31,
+        "random_state": 20261124,
+        "verbosity": -1
+      }
+    },
+    {
+      "id": "GB01_B",
+      "family": "lightgbm",
+      "group": "B",
+      "params": {
+        "deterministic": true,
+        "force_col_wise": true,
+        "learning_rate": 0.05,
+        "min_child_samples": 100,
+        "n_estimators": 300,
+        "n_jobs": 3,
+        "num_leaves": 31,
+        "random_state": 20261124,
+        "verbosity": -1
+      }
+    },
+    {
+      "id": "GB01_C",
+      "family": "lightgbm",
+      "group": "C",
+      "params": {
+        "deterministic": true,
+        "force_col_wise": true,
+        "learning_rate": 0.05,
+        "min_child_samples": 100,
+        "n_estimators": 300,
+        "n_jobs": 3,
+        "num_leaves": 31,
+        "random_state": 20261124,
+        "verbosity": -1
+      }
+    }
+  ],
+  "calibration": "raw probability; no additional calibrator",
+  "train": "all frozen development samples (246008); no holdout fitting or preprocessing",
+  "evaluation": "fixed random holdout (61503); no holdout-guided model selection",
+  "metrics": [
+    "ROC-AUC",
+    "AP",
+    "Brier Score",
+    "Log Loss",
+    "mean_pred",
+    "calibration intercept and slope",
+    "top 10% precision",
+    "top 10% recall"
+  ],
+  "primary_contrasts": [
+    [
+      "GB02_B",
+      "GB02_A"
+    ],
+    [
+      "GB02_C",
+      "GB02_B"
+    ],
+    [
+      "GB02_D",
+      "GB02_C"
+    ],
+    [
+      "GB02_D",
+      "LR02_D"
+    ],
+    [
+      "GB02_D",
+      "RF_D"
+    ]
+  ],
+  "secondary_contrasts": [
+    [
+      "GB02_D",
+      "GB02_A"
+    ],
+    [
+      "GB02_D",
+      "GB00_D"
+    ],
+    [
+      "GB02_D",
+      "GB01_D"
+    ],
+    [
+      "GB01_B",
+      "GB01_A"
+    ],
+    [
+      "GB01_C",
+      "GB01_B"
+    ],
+    [
+      "GB02_D",
+      "GB01_C"
+    ]
+  ],
+  "bootstrap": {
+    "resamples": 2000,
+    "seed": 20261127,
+    "unit": "application row; same resample indices for both models and all contrasts",
+    "metrics": [
+      "ROC-AUC",
+      "AP",
+      "Brier Score"
+    ],
+    "effect": "first minus second; positive AUC/AP difference and negative Brier difference favor first",
+    "interval": "percentile 2.5%,97.5%, nominal, conditional on fitted models; not adjusted for multiplicity",
+    "limitations": "does not capture training variability or unknown repeated-borrower dependence"
+  },
+  "limitations": [
+    "random holdout, not temporal holdout",
+    "pre-split full-data aggregate EDA was viewed",
+    "external scores have unknown construction and time availability",
+    "training and evaluation assume application-level units"
+  ],
+  "holdout_evaluated": false,
+  "phase4c_verification_sha256": "a382aee5f90dd6862d70703499db05dad47642acbc799a5c40836c6ceb3f7745",
+  "phase4c_results_sha256": "6c52c4ea99af85a6ad3a3ca571e7ee0e3fa3bb61104a811a2a667e8c2806c1b3"
+}

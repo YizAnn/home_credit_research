@@ -1,0 +1,150 @@
+{
+  "phase2a_reproduced": true,
+  "split": {
+    "dev_n": 246008,
+    "holdout_n": 61503,
+    "dev_id_sha256": "a811c13479010c4726f44e5f2f3d8d6f2d88a7504288db6777765bdf6e5eb945",
+    "holdout_id_sha256": "1f10af8f52c494c7babe7c19d528b95c16a7c15faf292f77a56b5f86b64c1cf1",
+    "folds": [
+      {
+        "fold": 0,
+        "train_n": 196806,
+        "val_n": 49202,
+        "train_id_sha256": "ae68ea64f14d4cc9263766c0989b455213cc9dd6c1689670f466b5b06bb45f7d",
+        "val_id_sha256": "1f436f4f2f6691135d02a0c13234fa7fb742fae225a94001464f5f82b2967dcd"
+      },
+      {
+        "fold": 1,
+        "train_n": 196806,
+        "val_n": 49202,
+        "train_id_sha256": "a10c08559b76b3e566d7e503f441a2e88d2f2b6a3fcbabfab831054675fb9622",
+        "val_id_sha256": "3085edf7711fd84f7148718dcfdba95ec68fd3810be7b8b559f23ed0127393d1"
+      },
+      {
+        "fold": 2,
+        "train_n": 196806,
+        "val_n": 49202,
+        "train_id_sha256": "5ad7d3623bfa6063c9dfed8201458f2ca7e52fdbeaa266d39de1b729e06f2829",
+        "val_id_sha256": "18285ac2f160576d0854e490f7a42ac71734155292303aa4e40711ac7ffaf75d"
+      },
+      {
+        "fold": 3,
+        "train_n": 196807,
+        "val_n": 49201,
+        "train_id_sha256": "0b21de37a6b35906d15b3a5e364bc7378e97b281549fc277b21d7b91b2993d57",
+        "val_id_sha256": "8566978ea284997142a1de7adff738b64a4bbfcf1a0743f0df4893fb4021813a"
+      },
+      {
+        "fold": 4,
+        "train_n": 196807,
+        "val_n": 49201,
+        "train_id_sha256": "bf49cf1a66ca32128b28620c47ef1693b2ab4468c881089672ee76734a3b4b79",
+        "val_id_sha256": "f5cdfebbc64fa6e72c9ed5c9126996dd0a75858cb03e8a49e10f6c464ee5c1db"
+      }
+    ]
+  },
+  "sources": {
+    "POS_CASH_balance": {
+      "source_rows": 10001358,
+      "dev_rows": 6838929,
+      "raw_coverage": 231633,
+      "unmatched_previous_rows": 234656,
+      "owner_conflict_rows": 0,
+      "matched_invalid_decision_rows": 0,
+      "rows_after_owner_and_decision_checks": 6838929,
+      "zero_month_rows": 0,
+      "positive_month_rows": 0,
+      "exact_projected_duplicate_rows": 0,
+      "conflicting_month_rows": 0,
+      "conflicting_month_keys": 0,
+      "eligible_rows": 6838929,
+      "coverage": 231633,
+      "negative_dpd_rows": 0
+    },
+    "credit_card_balance": {
+      "source_rows": 3840312,
+      "dev_rows": 2574919,
+      "raw_coverage": 69375,
+      "unmatched_previous_rows": 692716,
+      "owner_conflict_rows": 0,
+      "matched_invalid_decision_rows": 0,
+      "rows_after_owner_and_decision_checks": 2574919,
+      "zero_month_rows": 0,
+      "positive_month_rows": 0,
+      "exact_projected_duplicate_rows": 0,
+      "conflicting_month_rows": 0,
+      "conflicting_month_keys": 0,
+      "eligible_rows": 2574919,
+      "coverage": 69375,
+      "negative_dpd_rows": 0,
+      "negative_balance_rows": 1561,
+      "nonpositive_limit_rows": 502181
+    },
+    "installments_payments": {
+      "source_rows": 13605401,
+      "dev_rows": 9265784,
+      "raw_coverage": 233383,
+      "unmatched_previous_rows": 810201,
+      "owner_conflict_rows": 0,
+      "matched_invalid_decision_rows": 0,
+      "rows_after_owner_and_decision_checks": 9265784,
+      "invalid_due_or_payment_time_rows": 2006,
+      "missing_payment_date_rows": 2006,
+      "missing_payment_amount_rows": 2006,
+      "day_zero_rows": 0,
+      "exact_duplicate_rows": 0,
+      "eligible_record_rows": 9263778,
+      "versioned_schedule_keys": 8811352,
+      "multi_payment_keys": 443513,
+      "records_in_multi_payment_keys": 895939,
+      "inconsistent_prescribed_amount_keys": 0,
+      "incomplete_schedule_key_rows": 0,
+      "coverage": 233378,
+      "negative_payment_amount_rows": 0,
+      "negative_prescribed_amount_rows": 0
+    },
+    "cross_source_conflicting_prev_ids": 0,
+    "bureau_balance": {
+      "source_rows": 27299925,
+      "unmatched_bureau_rows": 3120184,
+      "matched_dev_rows": 11782921,
+      "rows_after_eligible_bureau_link": 11782902,
+      "raw_coverage": 74041,
+      "zero_month_rows": 277322,
+      "positive_month_rows": 0,
+      "exact_projected_duplicate_rows": 0,
+      "conflicting_month_rows": 0,
+      "conflicting_month_keys": 0,
+      "eligible_rows": 11505580,
+      "coverage": 73901,
+      "status_counts": {
+        "C": 5477417,
+        "0": 3630826,
+        "X": 2221942,
+        "1": 122437,
+        "5": 32944,
+        "2": 12202,
+        "3": 4711,
+        "4": 3101
+      }
+    }
+  },
+  "feature_counts": {
+    "A": 21,
+    "B": 28,
+    "C": 69,
+    "D": 122
+  },
+  "preprocess_smoke": {
+    "train_n": 5000,
+    "validation_n": 1000,
+    "encoded_columns": 202
+  },
+  "source_sha256": {
+    "POS_CASH_balance.csv": "0e13bc573ffa8fc29b3f00d975e557143193a405d675b0e4694b06fbdffcb0cd",
+    "credit_card_balance.csv": "a9cdc48900d55131c90f3128b991859aeb94ca1326fb5f4d1624b9fd03782247",
+    "bureau_balance.csv": "33e09f06174c26f0be6b8b7398886c69e7bf0abbb29b4122f7841ffe545729a9",
+    "installments_payments.zip": "b85b18355ba1b0023203da356a214e958f6ea38df4f9c6f46a592f11f2bcd3da"
+  },
+  "seconds": 53.87
+}

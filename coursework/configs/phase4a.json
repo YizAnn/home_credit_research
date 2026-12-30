@@ -1,0 +1,8 @@
+{
+ "selection":"highest exact mean AUC; ties lower complexity rank then mean logloss then candidate id",
+ "shared_lightgbm":"D winner reused across all groups",
+ "budget":"three candidates per family including baseline; 80 new fits, 40 reused fold metrics; RF deferred",
+ "candidates":{
+ "logistic":[{"id":"LR00","overrides":{},"rank":1,"reuse":true},{"id":"LR01","overrides":{"C":0.03},"rank":0,"reuse":false},{"id":"LR02","overrides":{"C":10.0},"rank":2,"reuse":false}],
+ "lightgbm":[{"id":"GB00","overrides":{},"rank":0,"reuse":true},{"id":"GB01","overrides":{"n_estimators":300},"rank":1,"reuse":false},{"id":"GB02","overrides":{"n_estimators":250,"num_leaves":63,"min_child_samples":150,"reg_lambda":2.0},"rank":2,"reuse":false}]
+ }}

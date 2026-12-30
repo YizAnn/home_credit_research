@@ -1,0 +1,180 @@
+{
+  "status": "PASS",
+  "scope": "Post-validation development-only descriptive EDA; no model fitting, prediction or holdout read.",
+  "source_archives": {
+    "S2": "d8998b5ba44ee2af2ec664816b3456099c9b4e8fcc8d60511a604e945a85ffd6",
+    "A6": "4f8b77fc9872e205c04cefef9beda2e30e0b63d6bdcbbad0cc83d73351d9542e"
+  },
+  "matrix_sha256": "24dc85187805b8c0b7ad68e3f6f32f8df876339e638091d8fc294cedf4f081e1",
+  "matrix_columns_excluding_id_target": 122,
+  "development_membership_sha256": "5607b13963347604958b1a7f7b160c5a55aaeec49eb93222ba11d995b3104c32",
+  "id_label_order_match": true,
+  "development_rows": 246008,
+  "positive_count": 19860,
+  "negative_count": 226148,
+  "a6_age_score_hist_sha256": "534907f14c876fe358fcc3a50e7f76066a429b36fef03fe2e473bd3b28b9c28e",
+  "phase2a_source_sha256": "661ebea418225333c29c1e635a21d07d39a5331545a5ec43857995e1c1a4de02",
+  "bandwidths": [
+    {
+      "feature": "age_years",
+      "n_pooled_valid": 246008,
+      "sample_sd": 11.947949698141622,
+      "iqr": 19.9151266255989,
+      "bandwidth": 0.8981441570566993,
+      "transform": "identity",
+      "degenerate": false
+    },
+    {
+      "feature": "EXT_SOURCE_2",
+      "n_pooled_valid": 245470,
+      "sample_sd": 0.19089263618805538,
+      "iqr": 0.27070279635118255,
+      "bandwidth": 0.014355952094509197,
+      "transform": "identity",
+      "degenerate": false
+    },
+    {
+      "feature": "credit_income_ratio",
+      "n_pooled_valid": 246008,
+      "sample_sd": 0.2933856529214215,
+      "iqr": 0.40781424129188715,
+      "bandwidth": 0.022054211525231356,
+      "transform": "log10",
+      "degenerate": false
+    },
+    {
+      "feature": "annuity_income_ratio",
+      "n_pooled_valid": 245998,
+      "sample_sd": 0.22975962094963964,
+      "iqr": 0.3006054628351368,
+      "bandwidth": 0.016751014446620874,
+      "transform": "log10",
+      "degenerate": false
+    }
+  ],
+  "checks": [
+    {
+      "feature": "age_years",
+      "target": 0,
+      "counts_close": true,
+      "degenerate": false,
+      "a6_denominator": 226148,
+      "a6_hist_sum": 226148,
+      "a6_denominator_match": true,
+      "a6_bin_counts_match": true,
+      "raw_grid_integral": 0.9999995890069929,
+      "analytic_grid_mass": 0.9999995947728682,
+      "quadrature_abs_diff": 5.765875221719341e-09,
+      "reflection": false,
+      "normalization": false,
+      "final_grid_integral": 0.9999995890069929
+    },
+    {
+      "feature": "age_years",
+      "target": 1,
+      "counts_close": true,
+      "degenerate": false,
+      "a6_denominator": 19860,
+      "a6_hist_sum": 19860,
+      "a6_denominator_match": true,
+      "a6_bin_counts_match": true,
+      "raw_grid_integral": 0.9999995053529616,
+      "analytic_grid_mass": 0.9999995125220945,
+      "quadrature_abs_diff": 7.1691329539547155e-09,
+      "reflection": false,
+      "normalization": false,
+      "final_grid_integral": 0.9999995053529616
+    },
+    {
+      "feature": "EXT_SOURCE_2",
+      "target": 0,
+      "counts_close": true,
+      "degenerate": false,
+      "a6_denominator": 225651,
+      "a6_hist_sum": 225651,
+      "a6_denominator_match": true,
+      "a6_bin_counts_match": true,
+      "raw_grid_integral": 1.0,
+      "analytic_grid_mass": 1.0,
+      "quadrature_abs_diff": 0.0,
+      "reflection": true,
+      "normalization": true,
+      "final_grid_integral": 1.0
+    },
+    {
+      "feature": "EXT_SOURCE_2",
+      "target": 1,
+      "counts_close": true,
+      "degenerate": false,
+      "a6_denominator": 19819,
+      "a6_hist_sum": 19819,
+      "a6_denominator_match": true,
+      "a6_bin_counts_match": true,
+      "raw_grid_integral": 1.0000000000000002,
+      "analytic_grid_mass": 1.0,
+      "quadrature_abs_diff": 2.220446049250313e-16,
+      "reflection": true,
+      "normalization": true,
+      "final_grid_integral": 1.0
+    },
+    {
+      "feature": "credit_income_ratio",
+      "target": 0,
+      "counts_close": true,
+      "degenerate": false,
+      "raw_grid_integral": 0.9999999938403548,
+      "analytic_grid_mass": 0.9999999940309089,
+      "quadrature_abs_diff": 1.905541280322609e-10,
+      "reflection": false,
+      "normalization": false,
+      "final_grid_integral": 0.9999999938403548
+    },
+    {
+      "feature": "credit_income_ratio",
+      "target": 1,
+      "counts_close": true,
+      "degenerate": false,
+      "raw_grid_integral": 0.9999999298594435,
+      "analytic_grid_mass": 0.9999999320293035,
+      "quadrature_abs_diff": 2.169859958378595e-09,
+      "reflection": false,
+      "normalization": false,
+      "final_grid_integral": 0.9999999298594435
+    },
+    {
+      "feature": "annuity_income_ratio",
+      "target": 0,
+      "counts_close": true,
+      "degenerate": false,
+      "raw_grid_integral": 0.9999999938099101,
+      "analytic_grid_mass": 0.9999999940306448,
+      "quadrature_abs_diff": 2.2073465277827609e-10,
+      "reflection": false,
+      "normalization": false,
+      "final_grid_integral": 0.9999999938099101
+    },
+    {
+      "feature": "annuity_income_ratio",
+      "target": 1,
+      "counts_close": true,
+      "degenerate": false,
+      "raw_grid_integral": 0.9999999295158837,
+      "analytic_grid_mass": 0.9999999320293035,
+      "quadrature_abs_diff": 2.513419805616479e-09,
+      "reflection": false,
+      "normalization": false,
+      "final_grid_integral": 0.9999999295158837
+    }
+  ],
+  "curve_rows": 5848,
+  "metadata_rows": 8,
+  "csv_readback": "PASS",
+  "fits": 0,
+  "holdout_member_reads": 0,
+  "versions": {
+    "python": "3.12.16",
+    "numpy": "2.3.5",
+    "pandas": "2.2.3",
+    "scipy": "1.17.0"
+  }
+}

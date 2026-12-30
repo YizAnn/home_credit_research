@@ -1,0 +1,15 @@
+__pycache__/
+*.pyc
+.venv/
+*.npz
+*.npy
+*.pkl
+*.joblib
+*.parquet
+*.zip
+*.log
+raw/
+private/
+local/
+plots/**/figures/
+plots/figures/

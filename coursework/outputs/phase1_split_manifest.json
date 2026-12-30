@@ -1,0 +1,53 @@
+{
+  "seed": 20261124,
+  "split": "stratified 80/20; sort ID before split and 5-fold CV",
+  "dev_n": 246008,
+  "dev_events": 19860,
+  "holdout_n": 61503,
+  "dev_id_sha256": "a811c13479010c4726f44e5f2f3d8d6f2d88a7504288db6777765bdf6e5eb945",
+  "holdout_id_sha256": "1f10af8f52c494c7babe7c19d528b95c16a7c15faf292f77a56b5f86b64c1cf1",
+  "folds": [
+    {
+      "fold": 0,
+      "train_n": 196806,
+      "val_n": 49202,
+      "train_id_sha256": "ae68ea64f14d4cc9263766c0989b455213cc9dd6c1689670f466b5b06bb45f7d",
+      "val_id_sha256": "1f436f4f2f6691135d02a0c13234fa7fb742fae225a94001464f5f82b2967dcd"
+    },
+    {
+      "fold": 1,
+      "train_n": 196806,
+      "val_n": 49202,
+      "train_id_sha256": "a10c08559b76b3e566d7e503f441a2e88d2f2b6a3fcbabfab831054675fb9622",
+      "val_id_sha256": "3085edf7711fd84f7148718dcfdba95ec68fd3810be7b8b559f23ed0127393d1"
+    },
+    {
+      "fold": 2,
+      "train_n": 196806,
+      "val_n": 49202,
+      "train_id_sha256": "5ad7d3623bfa6063c9dfed8201458f2ca7e52fdbeaa266d39de1b729e06f2829",
+      "val_id_sha256": "18285ac2f160576d0854e490f7a42ac71734155292303aa4e40711ac7ffaf75d"
+    },
+    {
+      "fold": 3,
+      "train_n": 196807,
+      "val_n": 49201,
+      "train_id_sha256": "0b21de37a6b35906d15b3a5e364bc7378e97b281549fc277b21d7b91b2993d57",
+      "val_id_sha256": "8566978ea284997142a1de7adff738b64a4bbfcf1a0743f0df4893fb4021813a"
+    },
+    {
+      "fold": 4,
+      "train_n": 196807,
+      "val_n": 49201,
+      "train_id_sha256": "bf49cf1a66ca32128b28620c47ef1693b2ab4468c881089672ee76734a3b4b79",
+      "val_id_sha256": "f5cdfebbc64fa6e72c9ed5c9126996dd0a75858cb03e8a49e10f6c464ee5c1db"
+    }
+  ],
+  "versions": {
+    "python": "3.13.5",
+    "pandas": "2.2.3",
+    "numpy": "2.3.5",
+    "sklearn": "1.8.0"
+  },
+  "holdout_analysis": "No subgroup EDA or model evaluation on holdout in this script. Prior full-sample aggregate audit predated split."
+}
