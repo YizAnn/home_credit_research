@@ -44,6 +44,8 @@ $env:MKL_NUM_THREADS = '3'
 python src/model_comparison.py --features "$work\development.csv" --manifest outputs/phase1_split_manifest.json --groups outputs/feature_groups_abcd.json --data-dir "$raw" --out "$work\baselines"
 python src/model_selection.py --features "$work\development.csv" --manifest outputs/phase1_split_manifest.json --groups outputs/feature_groups_abcd.json --config configs/phase4a.json --baseline "$work\baselines" --data-dir "$raw" --out "$work\tuning"
 python src/model_diagnostics.py --features "$work\development.csv" --manifest outputs/phase1_split_manifest.json --groups outputs/feature_groups_abcd.json --config configs/phase4b.json --previous "$work\tuning" --out "$work\diagnostics"
+# 如需复现论文中的三种特征定义比较：
+python src/feature_sensitivity.py --data-dir "$raw" --manifest outputs/phase1_split_manifest.json --groups outputs/feature_groups_abcd.json --previous "$work\diagnostics" --out "$work\sensitivity" --private-dir "$work\sensitivity_private"
 ```
 
 检查每次输出的 failures、成功折数和候选完整性；失败不得用部分结果代替完整比较。原程序包含 assert 型研究门禁，勿用 `python -O`。文件中的实验配置沿用原研究，模块名改为便于阅读的英文名称。跨系统版本相同不保证逐位数值一致。

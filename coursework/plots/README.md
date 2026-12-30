@@ -13,3 +13,5 @@ python plots/results/draw.py --out plots/results/figures
 SHAP 分布图使用此前已验收的分布图像及汇总贡献值，不包含逐申请 SHAP 数组；重新绘制不需要重新训练模型。KDE 坐标和其他 EDA 统计均来自冻结开发集。
 
 图形默认保存到各脚本附近的 figures/ 目录，EDA 脚本还会生成组图预览。绘图原始统计口径不随字体调整而改变。
+
+`eda/extract_group_statistics.py` 和 `eda/extract_density.py` 是补充交叉分组及 KDE 的原统计程序，供核对计算方法。其原始入口依赖冻结研究归档中的开发矩阵与审计表，其中申请级矩阵为私有文件，未随仓库公开。公开目录可以直接使用已经核验的汇总表和密度坐标重画图；不需要该私有归档。

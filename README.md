@@ -30,6 +30,6 @@
 - [历史累计增益](data/cumulative_gains.csv) · [十等频校准](data/historical_calibration_bins.csv) · [历史 AUC/AP](data/historical_auc_ap.csv) · [开发期对照](data/development_cv.csv)
 - `python3 scripts/draw_figures.py` 从聚合表重画图；`python3 examples/same_ranking.py` 用六条人工申请说明：严格单调变换可以保留排序，却改变 Log Loss。
 
-数据由 [Kaggle Home Credit Default Risk](https://www.kaggle.com/competitions/home-credit-default-risk) 发布。本仓只含聚合结果、说明和合成示例；没有原始竞赛数据、申请级预测、标签、模型权重、阈值或个人信息。本项目是离线课程研究，不是授信系统。
+数据由 [Kaggle Home Credit Default Risk](https://www.kaggle.com/competitions/home-credit-default-risk) 发布。主页展示部分包含聚合结果、研究说明和合成示例；课程目录另提供研究源码及复现方法。整个仓库均不公开原始竞赛数据、申请级预测、真实标签、模型权重或个人信息。本项目是离线课程研究，不是授信系统。
 
-**English summary.** An offline Home Credit study separating prioritization from probability quality. The historical random holdout is distinguished from later nested development cross-validation. This repository contains verified aggregates and an executable synthetic example, not a full reproduction of the fitted models.
+**English summary.** An offline Home Credit study separating prioritization from probability quality. The historical random holdout is distinguished from later nested development cross-validation. The coursework directory also provides the original research implementation, aggregate results and instructions for reproducing development experiments. No applicant-level data or fitted model artifacts are distributed.
